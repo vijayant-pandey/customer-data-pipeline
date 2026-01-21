@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "Rahul",
+    "last_name": "Sharma",
+    "email": "rahul.sharma@example.com",
+    "phone": "9999999999",
+    "address": "Delhi, India",
+    "date_of_birth": "1992-05-10",
+    "account_balance": 12000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Anjali",
+    "last_name": "Verma",
+    "email": "anjali.verma@example.com",
+    "phone": "8888888888",
+    "address": "Mumbai, India",
+    "date_of_birth": "1995-08-21",
+    "account_balance": 8500.75,
+    "created_at": "2024-01-02T11:15:00"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "Amit",
+    "last_name": "Patel",
+    "email": "amit.patel@example.com",
+    "phone": "7777777777",
+    "address": "Ahmedabad, India",
+    "date_of_birth": "1990-02-14",
+    "account_balance": 15000.00,
+    "created_at": "2024-01-03T09:30:00"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "Sneha",
+    "last_name": "Iyer",
+    "email": "sneha.iyer@example.com",
+    "phone": "6666666666",
+    "address": "Chennai, India",
+    "date_of_birth": "1993-11-05",
+    "account_balance": 6400.25,
+    "created_at": "2024-01-04T14:45:00"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "Rohit",
+    "last_name": "Mehta",
+    "email": "rohit.mehta@example.com",
+    "phone": "5555555555",
+    "address": "Pune, India",
+    "date_of_birth": "1989-06-18",
+    "account_balance": 22000.00,
+    "created_at": "2024-01-05T16:20:00"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "Neha",
+    "last_name": "Kapoor",
+    "email": "neha.kapoor@example.com",
+    "phone": "4444444444",
+    "address": "Gurgaon, India",
+    "date_of_birth": "1996-01-09",
+    "account_balance": 5100.90,
+    "created_at": "2024-01-06T12:00:00"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Vikas",
+    "last_name": "Singh",
+    "email": "vikas.singh@example.com",
+    "phone": "3333333333",
+    "address": "Lucknow, India",
+    "date_of_birth": "1991-03-27",
+    "account_balance": 9800.00,
+    "created_at": "2024-01-07T10:10:00"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Pooja",
+    "last_name": "Nair",
+    "email": "pooja.nair@example.com",
+    "phone": "2222222222",
+    "address": "Kochi, India",
+    "date_of_birth": "1994-09-12",
+    "account_balance": 7300.40,
+    "created_at": "2024-01-08T15:35:00"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "Arjun",
+    "last_name": "Reddy",
+    "email": "arjun.reddy@example.com",
+    "phone": "1111111111",
+    "address": "Hyderabad, India",
+    "date_of_birth": "1988-12-30",
+    "account_balance": 18500.60,
+    "created_at": "2024-01-09T09:50:00"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Kavita",
+    "last_name": "Joshi",
+    "email": "kavita.joshi@example.com",
+    "phone": "9090909090",
+    "address": "Jaipur, India",
+    "date_of_birth": "1997-07-04",
+    "account_balance": 4200.00,
+    "created_at": "2024-01-10T11:40:00"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "Suresh",
+    "last_name": "Yadav",
+    "email": "suresh.yadav@example.com",
+    "phone": "9191919191",
+    "address": "Patna, India",
+    "date_of_birth": "1985-10-17",
+    "account_balance": 30000.00,
+    "created_at": "2024-01-11T13:25:00"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Meera",
+    "last_name": "Malhotra",
+    "email": "meera.malhotra@example.com",
+    "phone": "9292929292",
+    "address": "Chandigarh, India",
+    "date_of_birth": "1992-04-22",
+    "account_balance": 6700.75,
+    "created_at": "2024-01-12T16:55:00"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Nitin",
+    "last_name": "Aggarwal",
+    "email": "nitin.aggarwal@example.com",
+    "phone": "9393939393",
+    "address": "Noida, India",
+    "date_of_birth": "1990-01-01",
+    "account_balance": 14200.00,
+    "created_at": "2024-01-13T10:05:00"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Riya",
+    "last_name": "Bansal",
+    "email": "riya.bansal@example.com",
+    "phone": "9494949494",
+    "address": "Indore, India",
+    "date_of_birth": "1998-06-16",
+    "account_balance": 3900.30,
+    "created_at": "2024-01-14T14:10:00"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Manish",
+    "last_name": "Chopra",
+    "email": "manish.chopra@example.com",
+    "phone": "9595959595",
+    "address": "Ludhiana, India",
+    "date_of_birth": "1987-09-09",
+    "account_balance": 25500.80,
+    "created_at": "2024-01-15T17:00:00"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Swati",
+    "last_name": "Kulkarni",
+    "email": "swati.kulkarni@example.com",
+    "phone": "9696969696",
+    "address": "Nagpur, India",
+    "date_of_birth": "1993-02-02",
+    "account_balance": 8100.00,
+    "created_at": "2024-01-16T09:45:00"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Deepak",
+    "last_name": "Mishra",
+    "email": "deepak.mishra@example.com",
+    "phone": "9797979797",
+    "address": "Bhopal, India",
+    "date_of_birth": "1989-11-11",
+    "account_balance": 13400.20,
+    "created_at": "2024-01-17T12:30:00"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Isha",
+    "last_name": "Gupta",
+    "email": "isha.gupta@example.com",
+    "phone": "9898989898",
+    "address": "Faridabad, India",
+    "date_of_birth": "1996-05-25",
+    "account_balance": 5600.60,
+    "created_at": "2024-01-18T15:15:00"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Harsh",
+    "last_name": "Jain",
+    "email": "harsh.jain@example.com",
+    "phone": "8080808080",
+    "address": "Udaipur, India",
+    "date_of_birth": "1991-08-08",
+    "account_balance": 9100.00,
+    "created_at": "2024-01-19T10:50:00"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Ayesha",
+    "last_name": "Khan",
+    "email": "ayesha.khan@example.com",
+    "phone": "8181818181",
+    "address": "Bengaluru, India",
+    "date_of_birth": "1994-12-19",
+    "account_balance": 12300.90,
+    "created_at": "2024-01-20T18:40:00"
+  }
+]
